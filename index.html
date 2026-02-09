@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honeypot Setup Simulator (Educational)</title>
+    <!-- Link to our CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Honeypot Setup Simulator (Educational)</h1>
+        <p>A decoy system used to detect and study cyber attacks.</p>
+    </header>
+
+    <!-- Main Content Container -->
+    <div class="container">
+
+        <!-- Info Section: Explains what a Honeypot is -->
+        <section class="info-section">
+            <div class="card">
+                <h3>What is a Honeypot?</h3>
+                <p>A honeypot is like a trap. It's a computer system intended to mimic likely targets of cyberattacks to detect, deflect, or study attempts to gain unauthorized access.</p>
+            </div>
+            <div class="card">
+                <h3>Why Use a Honeypot?</h3>
+                <ul>
+                    <li>Detect early signs of attacks.</li>
+                    <li>Learn about attacker behavior and tools.</li>
+                    <li>Divert attackers away from real, valuable systems.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Legal & Ethical Note</h3>
+                <p>Honeypots must be used ethically. They should only be deployed on networks you own or have explicit permission to monitor. Never use them to hack back.</p>
+            </div>
+        </section>
+
+        <!-- Network Diagram Section: Visual representation -->
+        <section class="diagram-section">
+            <h2>Network Diagram</h2>
+            <div class="network-grid">
+                <!-- Internet Box -->
+                <div id="internet-box" class="net-box internet">
+                    <h3>Internet</h3>
+                    <p>(External Traffic)</p>
+                </div>
+
+                <!-- Arrows Container -->
+                <div class="arrows">
+                    <div id="arrow-honey" class="arrow">↓ Traffic to Honeypot</div>
+                    <div id="arrow-real" class="arrow-safe">↓ Traffic to Real Server</div>
+                </div>
+
+                <!-- Server Boxes -->
+                <div class="servers">
+                    <!-- Honeypot Box (The Decoy) -->
+                    <div id="honeypot-box" class="net-box honeypot">
+                        <h3>Honeypot Server</h3>
+                        <p>(Decoy System)</p>
+                    </div>
+
+                    <!-- Real Server Box (The Asset) -->
+                    <div id="real-server-box" class="net-box real-server">
+                        <h3>Real Server</h3>
+                        <p>(Protected Asset)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulation Controls Section -->
+        <section class="controls-section">
+            <h2>Simulation Controls</h2>
+            <div class="control-panel">
+                <label for="attack-type">Attack Type:</label>
+                <select id="attack-type">
+                    <option value="scan">Port Scan</option>
+                    <option value="brute">Brute Force Login</option>
+                    <option value="malware">Malware Upload</option>
+                </select>
+                <button id="start-btn" onclick="startSimulation()">Start Attack Simulation</button>
+            </div>
+
+            <!-- Log Area: Shows simulated events -->
+            <div id="log-container">
+                <h3>System Log</h3>
+                <div id="log">
+                    <!-- Logs will appear here -->
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer Disclaimer -->
+    <footer>
+        <p>DISCLAIMER: This is an educational visualization only. No real network connections or attacks are performed.</p>
+    </footer>
+
+    <!-- Link to our JavaScript file for logic -->
+    <script src="script.js"></script>
+</body>
+</html>
